@@ -60,8 +60,13 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yerkovlad&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yerkovlad&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="top languages" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="top languages" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time" />
 </p>
 
 <p align="center">
@@ -69,7 +74,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yerkovlad&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/yerkovlad/yerkovlad/output/snake.svg" alt="contribution snake" />
 </p>
 
 <p align="center">
